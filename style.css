@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(230, 232, 240);
+}
+
+.container{
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+    width: 500px;
+    height: 575px;
+    box-shadow: 6px 6px 20px rgb(200, 209, 247);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: 0.4s;
+}
+
+h1{
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    color: rgb(10, 10, 77);
+}
+
+p{
+    text-align: center;
+    color: rgb(10, 10, 77);
+}
+
+.linha{
+    background-color: rgb(240, 240, 240);
+    width: 400px;
+    height: 2px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.entradas{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /*background-color: blanchedalmond;*/
+}
+
+label{
+    width: 130px;
+    margin-left: 4px;
+    color: rgb(10, 10, 77);
+    font-size: 10pt;
+    font-weight: bold;
+    text-align: left;
+    /*background-color: aquamarine;*/
+}
+
+input{
+    padding: 12px;
+    margin-left: 5px;
+    border-radius: 8px;
+    border: 1px solid rgb(209, 209, 209);
+    width: 260px;
+    
+}
+
+.icon{
+    margin-right: 4px;
+    background-color: rgb(230, 232, 240);
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 25px;
+    margin-bottom: 5px;
+    background-color: rgb(38, 38, 201);
+    color: white;
+    font-size: 12pt;
+    font-weight: normal;
+    transition: 0.4s;
+}
+
+button:hover{
+    opacity: 0.9;
+    transform: scale(1.04);
+}
+
+input:hover{
+    opacity: 0.9;
+    transform: scale(1.02);
+}

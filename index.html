@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Crédito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Análise de Crédito</h1>
+        <p>Preencha os dados abaixo para simular o seu financiamento</p>
+        <div class="linha"></div>
+        <!--Entrada Nome do Cliente-->
+        <div class="entradas">
+            <div class="icon">Icon</div>
+            <label for="nome">Nome do Cliente</label>
+            <input type="text" id="nome" placeholder="Digite o nome completo">
+        </div>
+        <!--Entrada Data de Nascimento-->
+        <div class="entradas">
+            <div class="icon">Icon</div>
+            <label for="data">Data de Nascimento</label>
+            <input type="date" id="data" placeholder="Data de Nascimento">
+        </div>
+        <!--Entrada Valor do Imóvel-->
+        <div class="entradas">
+            <div class="icon">Icon</div>
+            <label for="valor">Valor do Imóvel</label>
+            <input type="number" id="valor" placeholder="R$ 0,00">
+        </div>
+        <!--Entrada Juros Financimento-->
+        <div class="entradas">
+            <div class="icon">Icon</div>
+            <label for="taxa">Juros <br>Financiamento</label>
+            <input type="number" id="taxa" placeholder="% ao ano">
+        </div>       
+        <!--Entrada Salário Bruto-->
+        <div class="entradas">
+            <div class="icon">Icon</div>
+            <label for="salario">Salário Bruto</label>
+            <input type="number" id="salario" placeholder="R$ 0,00">
+        </div>
+        <!--Entrada Tempo de Financiamento-->
+        <div class="entradas">
+            <div class="icon">Icon</div>
+            <label for="tempo">Tempo de Financiamento</label>
+            <input type="number" id="tempo" placeholder="Tempo em anos">
+        </div>
+
+        <button onclick="simular()">Simular Financiamento</button>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
